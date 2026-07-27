@@ -1,0 +1,6 @@
+Git practice notes
+==================
+
+- This file is meant to change often.
+- Try adding, removing, and reordering lines.
+- Use it to observe how git records text edits.
